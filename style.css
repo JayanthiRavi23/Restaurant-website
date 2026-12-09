@@ -34,7 +34,7 @@ nav a{
 }
 nav a:hover{color: orange;}
 #home{
-    background-image: url("images/restaurant.png");
+    background-image: url("restaurant.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
